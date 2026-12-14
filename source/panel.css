@@ -1,0 +1,72 @@
+#showProgress,#progressPanel{font:15px/1.35 'Courier New',monospace;color:#fafafa;background:#090d0c;border:2px solid #eee}
+#showProgress{position:fixed;bottom:10px;right:14px;padding:6px 12px;cursor:pointer;z-index:3}
+#showProgress:hover,#progressPanel button:hover{background:#a1fac0;color:#000}
+#progressPanel{width:min(730px,90vw);max-height:87vh;box-sizing:border-box;padding:20px 24px;scrollbar-color:#678576 #101714}
+#progressPanel::backdrop{background:#000b}
+#progressPanel header,#reportForm{display:flex;align-items:center;gap:16px}
+#progressPanel h1{margin:0;font-size:24px}
+#points{margin-left:auto;color:#95ffb6;font-size:22px;white-space:nowrap}
+#progressPanel button,#progressPanel input{border:1px solid #a8bdb1;background:#101b16;color:white;font:inherit;padding:7px;cursor:pointer}
+#progressPanel input{display:block;width:100%;cursor:text;box-sizing:border-box}
+#meter{width:100%;accent-color:#78ec98;height:10px;margin:12px 0 4px}
+#summary,#progressPanel summary,#progressPanel a,.earned>span,.earned>b{color:#95ffb6}
+#summary{margin-bottom:12px}
+.mission{display:grid;grid-template-columns:36px 1fr 56px;gap:6px;padding:7px 0;border-top:1px solid #33413a}
+.mission b{text-align:right}
+.mission small{display:block;color:#c0ccc5;font-size:14px}
+#reportForm{align-items:end;flex-wrap:wrap}
+#reportForm label:first-child{flex:1 1 160px}
+#reportForm label:nth-child(2){width:92px}
+#reportForm button{background:#95ffb6;color:#000;font-weight:bold}
+#stats,#saved,#progressPanel details{font-size:13px;margin-top:14px}
+#progressPanel summary{cursor:pointer}
+#progressPanel pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#signature,#progressPanel footer{display:none}
+@page{size:letter portrait;margin:.48in}
+@media print{
+html,body{margin:0!important;background:white!important;height:auto!important;overflow:visible!important}
+body>*:not(#progressPanel),#progressPanel button,#meter,#reportForm,#saved,#progressPanel details{display:none!important}
+#progressPanel::backdrop{background:none}
+#progressPanel[open]{position:static;display:block;margin:0;width:100%;max-width:none;max-height:none;height:auto;overflow:visible;background:white;border:0;padding:0;font-size:11pt}
+#progressPanel,#progressPanel *{color:#000!important}
+#signature,#progressPanel footer{display:block;margin:10px 0;font-weight:bold;overflow-wrap:anywhere}
+#summary{margin:5px 0}
+.mission{padding:4px 0;border-color:#aaa;break-inside:avoid}
+.mission small{font-size:9pt}
+#progressPanel footer{font-size:9pt}
+}
+@media screen{
+#progressPanel header{position:sticky;top:-20px;background:#090d0c;padding:12px 0;z-index:1}
+#progressPanel button:focus-visible,#showProgress:focus-visible{outline:2px dashed #95ffb6;outline-offset:3px}
+}
+/* December 14, 2026 • named sessions and visibility summary */
+#startPanel{font:16px/1.4 'Courier New',monospace;color:#f5f5f5;background:#090d0c;border:2px solid white;width:min(485px,82vw);padding:24px;max-height:82vh}
+#startPanel::backdrop{background:#000e}
+#startPanel small,#startPanel label{color:#95ffb6}
+#startPanel h1{margin:4px 0 16px;font-size:26px}
+#startForm{display:grid;grid-template-columns:3fr 1fr;gap:14px}
+#startForm input{display:block;width:100%;box-sizing:border-box;background:#101b16;color:white;font:inherit;border:1px solid #a8bdb1;padding:8px}
+#startForm p,#startForm button{grid-column:1/-1;margin:0;font-size:15px}
+#startForm button{background:#95ffb6;color:#000;font:bold 16px monospace;border:none;padding:10px;cursor:pointer}
+#signature{display:block;font-weight:bold;overflow-wrap:anywhere}
+#activity{border-left:3px solid #95ffb6;padding:6px 10px;margin:10px 0 14px}
+#activity small{display:block;margin-top:3px}
+@media print{#activity{border-color:#111;padding:3px 7px;margin:6px 0}.mission{padding:3px 0}#signature{margin:5px 0}}
+
+#duration{padding:8px 0;font-size:18px;color:#95ffb6}
+#duration small{display:block;font-size:12px;color:#c0ccc5}
+#paused{font-size:13px}
+@media print{#duration{padding:2px 0;font-size:13pt}#duration small{font-size:8pt}#paused{display:none}.mission{padding:2px 0}}
+/* Window activity summary, December 14, 2026 */
+#signals{width:100%;border-collapse:collapse;font:inherit;margin:6px 0}
+#signals th,#signals td{padding:4px 0;text-align:right;border-bottom:1px solid #42564a}
+#signals :first-child:is(td,th){text-align:left}
+#signals td:last-child{white-space:nowrap}
+#signals th{color:#95ffb6}
+@media print{
+#signals{font-size:9pt;margin:3px 0}
+#signals th,#signals td{padding:1px 0;border-color:#bbb}
+#activity small{font-size:8pt}
+.mission{padding:1.5px 0}
+#stats,#progressPanel footer{margin:6px 0;font-size:8pt}
+}

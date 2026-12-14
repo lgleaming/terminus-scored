@@ -1,0 +1,31 @@
+<!-- Modified December 14, 2026. Student identification and visibility reporting. GPL v2. -->
+<dialog id="startPanel" aria-labelledby="welcomeTitle">
+<small>TERMINUS &nbsp; / &nbsp; CLASSROOM EDITION</small>
+<h1 id="welcomeTitle">Before you play</h1>
+<form id="startForm" autocomplete="off"><label>Student name<input id="student" required maxlength="60"></label>
+<label>Period<input id="period" required maxlength="12"></label>
+<p>Check your name and period. They lock when you start and appear on your report.</p>
+<p>Your browser saves your name, period and progress on this device. Use your own school profile.</p>
+<p>Active time pauses while hidden, during printing or after 90 seconds of inactivity. The report counts times you hide and return to the game. It also records how often and how long the visible game loses focus (3+ seconds) or the window uses less than 80% of the available screen width (10+ seconds). No other sites are identified. Your score is unaffected.</p>
+<button>Start game →</button></form></dialog>
+<button id="showProgress">Progress [0/50]</button>
+<dialog id="progressPanel" aria-labelledby="heading">
+<header><div><small>TERMINUS &nbsp; / &nbsp; CLASSROOM EDITION</small><h1 id="heading">Mission progress</h1></div><strong id="points"></strong><button id="closePanel">Close</button></header>
+<progress id="meter" max="50"></progress>
+<div id="summary"></div><div id="signature"></div>
+<section id="duration"><strong>Active time <span id="elapsed">00:00:00</span></strong><span id="paused"></span><small>Hours · minutes · seconds &nbsp; | &nbsp; Estimated across sessions</small></section><section id="activity"><strong id="away"></strong>
+<table id="signals"><thead><tr><th>Window activity</th><th>Count</th><th>Total time</th></tr></thead>
+<tbody><tr><td>Visible but out of focus (3s+)</td><td id="focusCount">0</td><td id="focusTime">00:00:00</td></tr>
+<tr><td>Window under 80% width (10s+)</td><td id="widthCount">0</td><td id="widthTime">00:00:00</td></tr></tbody></table>
+<small>These times can overlap. A narrow window may indicate split screen. No points deducted.</small></section><div id="rows"></div><div id="stats"></div>
+<p id="saved"></p>
+<form id="reportForm" autocomplete="off">
+<button>Print / Save PDF</button>
+</form>
+<footer>Student progress report · Generated on this device</footer>
+<details><summary>About &amp; licenses</summary>
+<p>Original Terminus by Shawn Conrad, Michaela LaVan, Michele Pratusevich, Emma Tolley and David Zou at MIT. Includes poosomooso’s contribution to <a href="https://github.com/mprat/Terminus/pull/101" target="_blank" rel="noopener">pull request 101</a>.</p>
+<p>Independent classroom edition for Leslie Leaming, modified December 14, 2026. Rescue, mission tracking, local progress, locked student details, visibility, focus and window width totals, active time and reporting added. No endorsement by the original authors or MIT is implied.</p>
+<p>Free to redistribute and modify under GNU GPL version 2. No warranty. <a href="https://github.com/mprat/Terminus" target="_blank" rel="noopener">Original project</a>. This page includes the game source. Use View page source to read it. Third-party components retain their licenses.</p>
+LICENSETEXT
+</details></dialog>

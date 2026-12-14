@@ -79,10 +79,10 @@ $(document).ready(function() {
                 var itemName = path.pop(), source = current_room;
                 for (var part of path) {
                     source = source && source.can_cd(part);
-                    if (!source) return term.echo("That is not reachable from here.");
+                    if (!source) return void term.echo("That is not reachable from here.");
                 }
-                if (command === "less") return term.echo(source.less([itemName]));
-                return term.echo(current_room.mv([itemName].concat(args.slice(1)), source));
+                if (command === "less") return void term.echo(source.less([itemName]));
+                return void term.echo(current_room.mv([itemName].concat(args.slice(1)), source));
             }
             var prev_room_to_test = current_room;
             if (args.length > 0 && args[0].indexOf("/") > 0){
